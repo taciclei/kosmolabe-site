@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Fiche établissement (lot EDU-SITE, 1.14). Sources : docs/marketing/1.14/EDUCATION.md §3. Contenu de la 1.14 :
+     à publier une fois la 1.14 en ligne. Une page A4 en français, une en anglais. Aucune ressource extérieure. -->
+<title>Fiche établissement</title>
+<meta name="description" content="Machine d'Anticythère : fiche d'une page pour les établissements scolaires, en français et en anglais.">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<style>
+:root { --ink: #1d1a16; --muted: #5d554b; --paper: #fbf8f2; --rule: #d9cfbf; --bronze: #8a5a2b; --warn: #8a2b2b; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink: #ece6dc; --muted: #b5aa9a;
+  --paper: #191714; --rule: #3a342c; --bronze: #d49a5e; --warn: #e08a8a; } }
+:root[data-theme="dark"] { --ink: #ece6dc; --muted: #b5aa9a; --paper: #191714; --rule: #3a342c; --bronze: #d49a5e; --warn: #e08a8a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.45 Georgia, "Times New Roman", serif; }
+nav, section { max-width: 52rem; margin: 0 auto; padding: 1.2rem 16px; }
+nav { font-size: .9rem; color: var(--muted); }
+nav a { color: var(--bronze); }
+h1 { font-size: 1.45rem; margin: .1rem 0 .2rem; color: var(--bronze); }
+.kicker { color: var(--muted); font-size: .85rem; margin: 0; }
+h2 { font-size: .9rem; margin: .9rem 0 .25rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+p { margin: .25rem 0; }
+ul { padding-left: 1.1rem; margin: .2rem 0; }
+li { margin: .1rem 0; }
+a { color: var(--bronze); overflow-wrap: anywhere; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.4rem; }
+@media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
+.warn { border-left: 3px solid var(--warn); padding: .3rem .7rem; margin: .5rem 0; }
+.foot { color: var(--muted); font-size: .78rem; border-top: 1px solid var(--rule); margin-top: .8rem; padding-top: .4rem; }
+section + section { border-top: 1px solid var(--rule); }
+@media print {
+  @page { size: A4; margin: 11mm; }
+  body { background: #fff; color: #000; font-size: 9.6pt; line-height: 1.32; }
+  nav { display: none; }
+  section { max-width: none; padding: 0; break-after: page; border: 0 !important; }
+  .cols { grid-template-columns: 1fr 1fr; }
+  a { color: #000; text-decoration: none; }
+}
+</style>
+</head>
+<body>
+<nav aria-label="Langue / Language"><a href="#fr">Français</a> · <a href="#en" hreflang="en">English</a> ·
+  <a href="index.html">Kit enseignant / Teacher kit</a> · <a href="../fr.html">Site</a></nav>
+
+<section id="fr">
+  <p class="kicker">Fiche établissement · app gratuite pour iPhone, iPad, Mac, Apple Watch et Apple TV</p>
+  <h1>Machine d'Anticythère</h1>
+  <p>La machine d'Anticythère est un calculateur astronomique grec à manivelle, construit au II<sup>e</sup> ou au
+    I<sup>er</sup> siècle av. J.-C. et retrouvé dans une épave au large de l'île d'Anticythère (épave découverte en 1900).
+    Il en reste 82 fragments, environ un tiers de la machine, avec 30 roues dentées en bronze, au Musée national
+    archéologique d'Athènes. L'app en montre la face et le dos, calculés comme ses engrenages les calculaient.</p>
+  <div class="cols">
+    <div>
+      <h2>Une reconstitution, dite comme telle</h2>
+      <ul>
+        <li>Calculée à partir des rapports d'engrenages d'une reconstruction publiée (Freeth et al., <em>Scientific
+          Reports</em> 11, 5821, 2021).</li>
+        <li>Chaque roue est marquée conservée, reconstruite ou hypothétique : sur les 69 roues du modèle, 30 conservées,
+          7 reconstituées, 32 hypothétiques.</li>
+        <li>L'écran « Que sait-on vraiment ? » sépare ce qui est <strong>attesté</strong>, <strong>reconstitué</strong>
+          ou <strong>ajouté par l'app</strong>, avec les sources.</li>
+        <li>La Machine 2.0, facultative, est une conception moderne (huit planètes, orbites de Kepler), pas une
+          reconstitution.</li>
+      </ul>
+      <h2>Pistes pour la classe</h2>
+      <ul>
+        <li>Sciences : le Soleil et la date, les phases de la Lune, les cycles (235 mois en 19 ans ; 223 mois du Saros,
+          environ 18 ans et 11 jours).</li>
+        <li>Mathématiques : rapports et fractions (la Lune fait 254/19 tours par an).</li>
+        <li>Histoire : le monde grec, une machine antique et ce qu'on en sait.</li>
+        <li>Technologie : roues dentées et trains d'engrenages.</li>
+        <li>Langues anciennes : inscriptions du cadran en grec ancien, mois corinthiens du dos.</li>
+      </ul>
+      <h2>Le kit enseignant</h2>
+      <p>Cinq fiches d'une page, une par étape de la visite « Lire la machine », pour 50 minutes chacune : 1. le Soleil
+        et la date ; 2. la Lune et sa phase ; 3. les planètes et la Machine 2.0 ; 4. le dos : Méton et les Jeux ; 5. le
+        Saros et la prochaine éclipse. Texte de l'app mot pour mot, activités, questions et éléments de réponse. En
+        français et en anglais.</p>
+    </div>
+    <div>
+      <h2>2027, année d'éclipses</h2>
+      <ul>
+        <li><strong>6 février 2027</strong> : éclipse annulaire de Soleil (Amérique du Sud, Afrique de l'Ouest).</li>
+        <li><strong>2 août 2027</strong> : éclipse totale de Soleil, dans une bande qui traverse le sud de l'Espagne,
+          l'Afrique du Nord et l'Égypte ; partielle autour (carte : NASA). En vacances d'été dans l'hémisphère nord :
+          à préparer avant la fin de l'année scolaire.</li>
+        <li>La machine annonce aussi ces éclipses ; l'app compare son annonce avec l'éclipse réelle (catalogues de la
+          NASA). La machine annonçait une éclipse possible, son mois et une heure approximative, jamais le lieu.</li>
+      </ul>
+      <p class="warn"><strong>Sécurité</strong> : ne jamais regarder le Soleil sans lunettes d'éclipse conformes à la
+        norme ISO 12312-2, même en partie caché. L'app montre l'éclipse à l'écran ; elle ne sert pas à observer le
+        Soleil.</p>
+      <h2>Équipement et confidentialité</h2>
+      <ul>
+        <li>Gratuite, sans achat intégré, sans publicité, sans compte.</li>
+        <li>Aucune donnée collectée, aucune connexion à Internet : l'app fonctionne hors ligne, et rien n'est collecté
+          sur les élèves.</li>
+        <li>Localisation facultative (Ciel réel, Boussole), utilisée sur l'appareil (sauf, arrondie à une dizaine de kilomètres,
+          vers votre propre Apple TV si vous la calibrez) ; « Ce soir » marche avec une ville
+          choisie, sans nouvelle autorisation.</li>
+        <li>iPhone et iPad (iOS et iPadOS 18), Mac (macOS 15), Apple Watch (watchOS 10), Apple TV (tvOS 18) : sur
+          l'Apple TV, le cadran à l'écran de la classe.</li>
+        <li>En 10 langues, dont le grec, l'anglais, l'espagnol et l'allemand.</li>
+      </ul>
+      <h2>Liens</h2>
+      <ul>
+        <li>Site : taciclei.github.io/kosmolabe-site</li>
+        <li>Kit enseignant : taciclei.github.io/kosmolabe-site/teacher/</li>
+        <li>App Store : apps.apple.com/app/id6820847358</li>
+        <li>Contact : taciclei@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">Reconstitution de la machine d'Anticythère par taciclei (CC BY 4.0), d'après T. Freeth et al.,
+    <em>Scientific Reports</em> 11, 5821 (2021). Apple, App Store, iPhone, iPad, Mac, Apple Watch et Apple TV sont des
+    marques d'Apple Inc. Cette app n'est pas affiliée à Apple.</p>
+</section>
+
+<section id="en" lang="en">
+  <p class="kicker">Fact sheet for schools · free app for iPhone, iPad, Mac, Apple Watch and Apple TV</p>
+  <h1>Antikythera Mechanism Dial</h1>
+  <p>The Antikythera Mechanism is a hand-cranked ancient Greek astronomical calculator, built in the 2nd or 1st century
+    BC and found in a shipwreck off the island of Antikythera (wreck discovered in 1900). 82 fragments survive, about a
+    third of the machine, with 30 bronze gears, at the National Archaeological Museum in Athens. The app shows its front
+    and its back, computed the way its gears computed them.</p>
+  <div class="cols">
+    <div>
+      <h2>A reconstruction, and it says so</h2>
+      <ul>
+        <li>Computed from the gear ratios of a published reconstruction (Freeth et al., <em>Scientific Reports</em> 11,
+          5821, 2021).</li>
+        <li>Each gear is marked surviving, reconstructed or hypothetical: of the 69 gears in the model, 30 surviving,
+          7 reconstructed, 32 hypothetical.</li>
+        <li>The “What do we really know?” screen separates what is <strong>attested</strong>,
+          <strong>reconstructed</strong> or <strong>added by the app</strong>, with the sources.</li>
+        <li>Machine 2.0, optional, is a modern design (eight planets, Kepler orbits), not a reconstruction.</li>
+      </ul>
+      <h2>Ideas for the classroom</h2>
+      <ul>
+        <li>Science: the Sun and the date, the phases of the Moon, cycles (235 months in 19 years; the Saros, 223 months,
+          about 18 years and 11 days).</li>
+        <li>Mathematics: ratios and fractions (the Moon turns 254/19 times a year).</li>
+        <li>History: the Greek world, an ancient machine and what we know about it.</li>
+        <li>Technology: gear wheels and gear trains.</li>
+        <li>Classics: the dial's inscriptions in ancient Greek, the Corinthian months on the back.</li>
+      </ul>
+      <h2>The teacher kit</h2>
+      <p>Five one-page sheets, one per step of the tour “Reading the Machine”, 50 minutes each: 1. the Sun and the date;
+        2. the Moon and its phase; 3. the planets and Machine 2.0; 4. the back: Meton and the Games; 5. the Saros and the
+        next eclipse. The app's text word for word, activities, questions and answers. In French and English.</p>
+    </div>
+    <div>
+      <h2>2027, a year of eclipses</h2>
+      <ul>
+        <li><strong>6 February 2027</strong>: annular solar eclipse (South America, West Africa).</li>
+        <li><strong>2 August 2027</strong>: total solar eclipse, along a path across southern Spain, North Africa and
+          Egypt; partial around it (map: NASA). During the northern summer holidays: prepare it before the end of the
+          school year.</li>
+        <li>The machine announces these eclipses too; the app compares its announcement with the real eclipse (NASA
+          catalogs). The machine announced a possible eclipse, its month and an approximate hour, never the place.</li>
+      </ul>
+      <p class="warn"><strong>Safety</strong>: never look at the Sun without eclipse glasses that meet ISO 12312-2, even
+        when it is partly covered. The app shows the eclipse on the screen; it is not a way to observe the Sun.</p>
+      <h2>Devices and privacy</h2>
+      <ul>
+        <li>Free, no in-app purchase, no ads, no account.</li>
+        <li>No data collected, no internet connection: the app works offline, and nothing is collected about pupils.</li>
+        <li>Location optional (Real Sky, Compass), used on the device (except, rounded to about ten kilometres, to your own
+          Apple TV if you calibrate it); “Tonight” works with a chosen city, with no new
+          permission.</li>
+        <li>iPhone and iPad (iOS and iPadOS 18), Mac (macOS 15), Apple Watch (watchOS 10), Apple TV (tvOS 18): on Apple TV,
+          the dial on the classroom screen.</li>
+        <li>In 10 languages, including Greek, French, Spanish and German.</li>
+      </ul>
+      <h2>Links</h2>
+      <ul>
+        <li>Website: taciclei.github.io/kosmolabe-site</li>
+        <li>Teacher kit: taciclei.github.io/kosmolabe-site/teacher/</li>
+        <li>App Store: apps.apple.com/app/id6820847358</li>
+        <li>Contact: taciclei@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">Antikythera Mechanism reconstruction by taciclei (CC BY 4.0), after T. Freeth et al., <em>Scientific
+    Reports</em> 11, 5821 (2021). Apple, App Store, iPhone, iPad, Mac, Apple Watch and Apple TV are trademarks of Apple
+    Inc. This app is not affiliated with Apple.</p>
+</section>
+</body>
+</html>

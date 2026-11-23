@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Version 1.14 content (back of the machine, tour, eclipse announcements, Tonight, custom date, widgets, 10 languages):
+     publish only once 1.14 is live (docs/marketing/PUBLISH_SITE.md, « Pages de la 1.14 »). -->
 <title>Antikythera Mechanism Dial — the ancient Greek computer on iPhone, iPad, Mac, Apple Watch and Apple TV</title>
-<meta name="description" content="The front dial of the Antikythera Mechanism, computed from the gear ratios of a published reconstruction (Freeth et al., 2021). Free, no ads, no account, no data collected.">
+<meta name="description" content="The front and the back of the Antikythera Mechanism, computed from the gear ratios of a published reconstruction (Freeth et al., 2021), plus an optional Machine 2.0. Free, no ads, no account, no data collected.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#faf7f1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12100d" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://taciclei.github.io/kosmolabe-site/">
 <link rel="alternate" hreflang="en" href="https://taciclei.github.io/kosmolabe-site/">
 <link rel="alternate" hreflang="fr" href="https://taciclei.github.io/kosmolabe-site/fr.html">
+<link rel="alternate" hreflang="de" href="https://taciclei.github.io/kosmolabe-site/de.html">
+<link rel="alternate" hreflang="el" href="https://taciclei.github.io/kosmolabe-site/el.html">
 <link rel="alternate" hreflang="x-default" href="https://taciclei.github.io/kosmolabe-site/">
 <link rel="icon" type="image/png" href="img/icon-64.png">
 <link rel="apple-touch-icon" href="img/icon-256.png">
@@ -18,7 +22,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Antikythera Mechanism Dial">
 <meta property="og:title" content="Antikythera Mechanism Dial">
-<meta property="og:description" content="The front dial of the Antikythera Mechanism, computed from its gears. iPhone, iPad, Mac, Apple Watch and Apple TV. Free, no data collected.">
+<meta property="og:description" content="The front and the back of the Antikythera Mechanism, computed from its gears. iPhone, iPad, Mac, Apple Watch and Apple TV. Free, no data collected.">
 <meta property="og:url" content="https://taciclei.github.io/kosmolabe-site/">
 <meta property="og:image" content="https://taciclei.github.io/kosmolabe-site/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -26,12 +30,46 @@
 <meta property="og:image:alt" content="3D render of the reconstructed Antikythera Mechanism, front dial in bronze">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="el_GR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Antikythera Mechanism Dial">
-<meta name="twitter:description" content="The front dial of the Antikythera Mechanism, computed from its gears. Free, no data collected.">
+<meta name="twitter:description" content="The front and the back of the Antikythera Mechanism, computed from its gears. Free, no data collected.">
 <meta name="twitter:image" content="https://taciclei.github.io/kosmolabe-site/img/og.jpg">
 <meta name="twitter:image:alt" content="3D render of the reconstructed Antikythera Mechanism, front dial in bronze">
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Antikythera Mechanism Dial",
+  "alternateName": ["Machine d'Anticythère", "Mechanismus von Antikythera", "Μηχανισμός των Αντικυθήρων", "Mecanismo de Anticitera", "Macchina di Anticitera", "Máquina de Anticítera", "アンティキティラ島の機械", "安提基特拉机械", "安提基特拉機械"],
+  "description": "The front and the back of the Antikythera Mechanism, computed from the gear ratios of a published reconstruction (Freeth et al., 2021), plus an optional modern Machine 2.0. Free, no ads, no account, no data collected.",
+  "applicationCategory": "EducationalApplication",
+  "applicationSubCategory": "Astronomy",
+  "operatingSystem": "iOS 18, iPadOS 18, macOS 15, watchOS 10, tvOS 18",
+  "softwareVersion": "1.14",
+  "inLanguage": ["en", "fr", "de", "el", "es", "it", "ja", "pt-BR", "zh-Hans", "zh-Hant"],
+  "url": "https://taciclei.github.io/kosmolabe-site/",
+  "downloadUrl": "https://apps.apple.com/app/id6820847358",
+  "installUrl": "https://apps.apple.com/app/id6820847358",
+  "image": "https://taciclei.github.io/kosmolabe-site/img/og.jpg",
+  "screenshot": [
+    "https://taciclei.github.io/kosmolabe-site/img/shots/en/ipad-01_cadran.jpg",
+    "https://taciclei.github.io/kosmolabe-site/img/shots/en/ipad-04_eclipse.jpg",
+    "https://taciclei.github.io/kosmolabe-site/img/shots/en/mac-01_cadran.jpg"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+  "author": {"@type": "Person", "name": "taciclei", "email": "taciclei@gmail.com"},
+  "isBasedOn": {
+    "@type": "CreativeWork",
+    "name": "Antikythera Mechanism reconstruction by taciclei, after T. Freeth et al., Scientific Reports 11, 5821 (2021)",
+    "url": "https://github.com/taciclei/antikythera-mechanism",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}
+</script>
 </head>
 <body>
 <header class="top">
@@ -39,11 +77,16 @@
     <a class="brand" href="index.html"><img src="img/icon-64.png" alt="" width="32" height="32">Antikythera Mechanism Dial</a>
     <nav aria-label="Site">
       <a href="#features">Features</a>
+      <a href="#machine-2">Machine 2.0</a>
+      <a href="#devices">Devices</a>
       <a href="#method">Method</a>
+      <a href="#teachers">Teachers</a>
       <a href="press.html">Press</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy</a>
       <a href="fr.html" hreflang="fr" lang="fr">Français</a>
+      <a href="de.html" hreflang="de" lang="de">Deutsch</a>
+      <a href="el.html" hreflang="el" lang="el">Ελληνικά</a>
     </nav>
   </div>
 </header>
@@ -55,15 +98,15 @@
     <img src="img/hero.jpg" alt="">
   </div>
   <div class="wrap">
-    <p class="eyebrow">iPhone · iPad · Mac · Apple Watch · Apple TV</p>
+    <p class="eyebrow">iPhone · iPad · Mac · Apple Watch · Apple TV</p>
     <h1 id="title">The ancient Greek computer, turning again.</h1>
     <p class="lead">Antikythera Mechanism Dial brings back the front dial of the Antikythera Mechanism and computes it from the
       gear ratios of a published reconstruction (Freeth et al., 2021). Turn the crank and watch the Sun, the Moon and the
-      planets move through the centuries.</p>
+      planets move through the centuries; turn the machine over for its calendar and eclipse spirals.</p>
     <div class="cta">
       <a class="btn" href="https://apps.apple.com/app/id6820847358">Free on the App Store</a>
       <ul class="badges">
-        <li>No ads</li><li>No account</li><li>No data collected</li><li>9 languages</li>
+        <li>No ads</li><li>No account</li><li>No data collected</li><li>10 languages</li>
       </ul>
     </div>
     <p class="credit">Video (French labels): Antikythera Mechanism reconstruction by taciclei,
@@ -80,7 +123,8 @@
       Antikythera Mechanism, a hand-cranked astronomical calculator built in the 2nd or 1st century BC, the oldest known
       complex geared machine. Its fragments are kept at the National Archaeological Museum in Athens.</p>
     <p>Its front dial showed the positions of the Sun and the Moon, the phase of the Moon and, according to its inscriptions,
-      the planets. This app shows that dial, computed the way its gears computed it.</p>
+      the planets; its back carried a calendar and the eclipse cycle. This app shows both faces, computed the way its gears
+      computed them.</p>
   </div>
 </section>
 
@@ -107,7 +151,7 @@
         <h2>The next eclipse, according to the machine</h2>
         <p>A countdown to the next eclipse predicted by the machine, with what the Saros dial announced: its cell and its glyph.
           When the real eclipse is known, the app compares the two.</p>
-        <p>For the annular solar eclipse of 6 February 2027, the machine is 3.3 hours early.</p>
+        <p>For the annular solar eclipse of 6 February 2027, the machine is 3.3 hours early.</p>
       </div>
       <div class="shots portrait">
         <figure class="ipad"><img src="img/shots/en/ipad-04_eclipse.jpg" alt="iPad in portrait: the card of the solar eclipse of 6 February 2027, announced by the Dragon hand and the Saros dial, cell 162, and compared with the real eclipse" width="900" height="1200" loading="lazy"><figcaption>iPad</figcaption></figure>
@@ -147,18 +191,105 @@
   </div>
 </section>
 
-<section id="platforms" aria-labelledby="platforms-title">
+<section id="whole-machine" aria-labelledby="whole-machine-title">
+  <div class="wrap">
+    <p class="eyebrow">Version 1.14</p>
+    <h2 id="whole-machine-title">The whole machine</h2>
+    <p class="muted" style="max-width:44rem">The back of the historical machine, a short guided tour, the eclipses announced
+      ahead of time, tonight's sky and any date you choose. Everything is computed on the device; nothing is sent anywhere.</p>
+    <div class="platforms">
+      <div class="card"><h3>The back <span class="tag">New</span></h3><p>The Metonic and Saros spirals, the Games and the Callippic cycle, and the Exeligmos dial: each pointer is driven by the same gear train as the front. On iPhone, iPad and Mac, a Saros cell opens its eclipse's card.</p></div>
+      <div class="card"><h3>Reading the Machine</h3><p>A short five-step tour, from the Sun to the next eclipse, on all five devices: the More menu on iPhone and iPad, the Help menu on Mac, Settings on Apple TV and Apple Watch.</p></div>
+      <div class="card"><h3>Eclipses announced</h3><p>On iPhone and iPad, a notification at 9 a.m. the day before if you turn on Announce eclipses (off by default); on the day itself, a countdown on the iPhone's Lock Screen. Both are local: no server, no account.</p></div>
+      <div class="card"><h3>Siri and Shortcuts</h3><p>Next eclipse, Where is the Moon? and Open a body, on iPhone, iPad and Mac.</p></div>
+      <div class="card"><h3>In your room</h3><p>The reconstructed gears in augmented reality, at the model's 1:1 scale (about 30 cm tall), on iPhone and iPad, placed on your floor or your table.</p></div>
+      <div class="card"><h3>What do we really know?</h3><p>Sixteen facts in three levels: attested by the fragments, reconstructed, or added by the app, each with its sources. On iPhone and iPad in Settings › About, on Mac in the Help menu, on Apple TV in Settings › About.</p></div>
+      <div class="card"><h3>Tonight <span class="tag">New</span></h3><p>Sunset and sunrise, the Moon's phase, the planets visible to the naked eye and the next eclipse where you are, on iPhone, iPad and Apple Watch. No new permission: a city you choose, or the location you already allowed, or an approximate place from your time zone.</p></div>
+      <div class="card"><h3>Any date <span class="tag">New</span></h3><p>Any day from 1001 BC to 4999: Custom date in Go to… on iPhone and iPad, Custom Date… (⇧⌘L) on Mac. Before 15 October 1582, days are in the Julian calendar.</p></div>
+      <div class="card"><h3>Widgets your way <span class="tag">New</span></h3><p>Choose the machine for each Dial, Sun and Moon or Planets widget, historical or 2.0, and a body for the Dial. On Mac, Dial, Sun and Moon, Planets and Next eclipse widgets, on the desktop and in Notification Center.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="machine-2" class="alt" aria-labelledby="machine-2-title">
+  <div class="wrap">
+    <p class="eyebrow">Machine 2.0</p>
+    <h2 id="machine-2-title">The machine, redesigned with what we know today</h2>
+    <p style="max-width:44rem">Machine 2.0 is an optional modern design, <strong>not a reconstruction</strong>: a machine of
+      the same kind, with gears, that shows what astronomy knows today. The historical machine remains the default; switch
+      with “Historical | 2.0” on the main screen of iPhone, iPad, Mac and Apple TV.</p>
+    <div class="platforms">
+      <div class="card"><h3>Eight planets</h3><p>Uranus and Neptune join the five planets of antiquity, on Kepler orbits approximated by mechanisms, with the Gregorian calendar on the ring.</p></div>
+      <div class="card"><h3>Orrery</h3><p>The solar system seen from above, turned by the same crank. On iPhone, iPad, Mac, Apple TV and Apple Watch.</p></div>
+      <div class="card"><h3>Sub-dials</h3><p>A 24-hour clock with mean time and sidereal time, and the equation of time, in the corners of the dial: iPad, Mac, Apple TV and most iPhones in portrait.</p></div>
+      <div class="card"><h3>Jupiter and its four large moons</h3><p>Io, Europa, Ganymede and Callisto on a sub-dial driven by gears. Jupiter's card places them as seen through a telescope from Earth, allowing for the 33 to 54 minutes their light takes to reach us; on Apple Watch, in Jupiter's card.</p></div>
+    </div>
+    <p class="note">Machine 2.0 never changes the historical machine: they are two separate machines in the same app.</p>
+  </div>
+</section>
+
+<section id="devices" aria-labelledby="devices-title">
   <div class="wrap">
     <p class="eyebrow">One free app</p>
-    <h2 id="platforms-title">On all your Apple devices</h2>
+    <h2 id="devices-title">On all your Apple devices</h2>
     <p class="muted">One App Store page, free everywhere, no in-app purchase.</p>
     <div class="platforms">
-      <div class="card"><h3>iPad <span class="tag">New</span></h3><p>A large dial and, in landscape, a column for the date, the celestial bodies and the crank. Extra-large Home Screen widget. iPadOS 17 or later.</p></div>
-      <div class="card"><h3>iPhone</h3><p>Home Screen and Lock Screen widgets, StandBy, a black bedside mode with a red night palette. iOS 17 or later.</p></div>
-      <div class="card"><h3>Apple Watch</h3><p>The Digital Crown turns the crank. Always On display, complications and a Smart Stack widget. watchOS 10 or later.</p></div>
-      <div class="card"><h3>Mac</h3><p>Scroll over the dial to move time, keyboard shortcuts, Time and Dial menus. macOS 14 or later.</p></div>
-      <div class="card"><h3>Apple TV</h3><p>The dial on the big screen, the crank on the remote, Real Sky once calibrated with your iPhone or iPad (Apple TV 4K). tvOS 17 or later.</p></div>
-      <div class="card"><h3>9 languages</h3><p>English, French, German, Greek, Spanish, Italian, Japanese, Portuguese (Brazil) and Simplified Chinese.</p></div>
+      <article class="card" id="iphone" aria-labelledby="iphone-title">
+        <h3 id="iphone-title">iPhone</h3>
+        <ul class="small" style="margin:0;padding-left:1.1rem">
+          <li>The dial and its time wheel, the Mechanism in 3D, Real Sky and Compass.</li>
+          <li>Home Screen and Lock Screen widgets, StandBy, a black bedside mode with a red night palette.</li>
+          <li>The back, the tour, eclipse notifications and, on the day, a countdown on the Lock Screen.</li>
+          <li>Siri and Shortcuts; the mechanism in augmented reality.</li>
+          <li>Tonight; any date from 1001 BC to 4999; each widget set to its own machine.</li>
+          <li>iOS 18 or later.</li>
+        </ul>
+      </article>
+      <article class="card" id="ipad" aria-labelledby="ipad-title">
+        <h3 id="ipad-title">iPad</h3>
+        <ul class="small" style="margin:0;padding-left:1.1rem">
+          <li>A large dial and, in landscape, a column for the date, the celestial bodies and the crank.</li>
+          <li>Keyboard shortcuts (arrows, T for now, space for Play, ⌘J for Go to…) and pointer hover.</li>
+          <li>Extra-large Home Screen widget; the Machine 2.0 sub-dials.</li>
+          <li>The back, the tour, eclipse notifications, Siri and Shortcuts, augmented reality.</li>
+          <li>Tonight; any date from 1001 BC to 4999; each widget set to its own machine.</li>
+          <li>iPadOS 18 or later.</li>
+        </ul>
+      </article>
+      <article class="card" id="apple-watch" aria-labelledby="watch-title">
+        <h3 id="watch-title">Apple Watch</h3>
+        <ul class="small" style="margin:0;padding-left:1.1rem">
+          <li>The Digital Crown turns the crank; a quiet Always On display.</li>
+          <li>Complications for your watch faces and a Smart Stack widget.</li>
+          <li>The back as a list of months, scrolled with the Digital Crown; the tour in Settings.</li>
+          <li>Machine 2.0 with the Orrery and Jupiter's moons; Real Sky on watches with a compass (Series 5 or later, SE, Ultra).</li>
+          <li>Tonight in Settings: the Sun, the Moon and the visible planets, with no compass needed.</li>
+          <li>watchOS 10 or later.</li>
+        </ul>
+      </article>
+      <article class="card" id="mac" aria-labelledby="mac-title">
+        <h3 id="mac-title">Mac</h3>
+        <ul class="small" style="margin:0;padding-left:1.1rem">
+          <li>Scroll over the dial to move time; arrow keys, space for Play, T for now; Time and Dial menus.</li>
+          <li>The back (⌘D): click a Saros cell for its eclipse.</li>
+          <li>The tour in the Help menu; Siri and Shortcuts.</li>
+          <li>Machine 2.0 with its sub-dials and the Orrery.</li>
+          <li>Desktop and Notification Center widgets; Custom Date… (⇧⌘L); What do we really know? in the Help menu.</li>
+          <li>macOS 15 or later.</li>
+        </ul>
+      </article>
+      <article class="card" id="apple-tv" aria-labelledby="tv-title">
+        <h3 id="tv-title">Apple TV</h3>
+        <ul class="small" style="margin:0;padding-left:1.1rem">
+          <li>The dial on the big screen with the bodies' full names, the crank on the remote, an ambient mode.</li>
+          <li>The back: the remote steps through the months and the Saros cells; the tour in Settings.</li>
+          <li>Real Sky once calibrated with your iPhone or iPad (Apple TV 4K); Top Shelf.</li>
+          <li>Machine 2.0 with its sub-dials, the Orrery and Jupiter's moons.</li>
+          <li>What do we really know? in Settings › About.</li>
+          <li>tvOS 18 or later.</li>
+        </ul>
+      </article>
+      <div class="card"><h3>10 languages</h3><p>English, French, German, Greek, Spanish, Italian, Japanese, Portuguese (Brazil), Simplified Chinese and Traditional Chinese.</p></div>
     </div>
     <div class="platform-shots">
       <figure><img src="img/shots/en/mac-01_cadran.jpg" alt="The Mac app: the dial in a window" width="1200" height="750" loading="lazy"><figcaption>Mac</figcaption></figure>
@@ -190,15 +321,30 @@
   </div>
 </section>
 
-<section id="privacy" aria-labelledby="privacy-title">
+<section id="teachers" aria-labelledby="teachers-title">
+  <div class="wrap">
+    <p class="eyebrow">For teachers</p>
+    <h2 id="teachers-title">A teacher kit, in French and English</h2>
+    <p style="max-width:44rem">Five one-page lesson sheets, one per step of the tour “Reading the Machine”, for a 50-minute
+      session each: the app's own text, word for word, activities that ask pupils to read the dial, questions with answers,
+      and the facts of “What do we really know?” with their level: attested, reconstructed or added by the app. Nothing is
+      collected about pupils: no account, no ads, no internet connection.</p>
+    <ul class="links">
+      <li><a href="teacher/index.html" hreflang="fr">Teacher kit, printable</a> (French, then English; one sheet per A4 page)</li>
+      <li><a href="teacher/fiche-etablissement.html#en">One-page fact sheet for schools</a> (English and French)</li>
+    </ul>
+  </div>
+</section>
+
+<section id="privacy" class="alt" aria-labelledby="privacy-title">
   <div class="wrap">
     <p class="eyebrow">Privacy</p>
     <h2 id="privacy-title">Nothing leaves your devices</h2>
     <p style="max-width:44rem">The app collects no data. No account, no advertising, no analytics, no tracking, no third-party
       SDK, no internet connection. Your location, if you allow it for Real Sky or Compass, is used only on the device, except
       that it is sent, rounded to about ten kilometres, to your own Apple TV when you calibrate it: the only link is the
-      optional local one between your own iPhone or iPad and your own Apple TV. This website has no cookies, no
-      trackers and loads nothing from other sites.</p>
+      optional local one between your own iPhone or iPad and your own Apple TV. Eclipse notifications are scheduled on the
+      device. This website has no cookies, no trackers and loads nothing from other sites.</p>
     <p><a href="privacy.html">Full privacy policy</a></p>
   </div>
 </section>
@@ -209,9 +355,12 @@
     <nav aria-label="Footer">
       <a href="https://apps.apple.com/app/id6820847358">App Store</a>
       <a href="press.html">Press kit</a>
+      <a href="teacher/index.html" hreflang="fr">Teacher kit</a>
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy policy</a>
       <a href="fr.html" hreflang="fr" lang="fr">Version française</a>
+      <a href="de.html" hreflang="de" lang="de">Deutsche Version</a>
+      <a href="el.html" hreflang="el" lang="el">Ελληνική έκδοση</a>
       <a href="mailto:taciclei@gmail.com">taciclei@gmail.com</a>
     </nav>
     <p>Antikythera Mechanism reconstruction by taciclei (CC BY 4.0); after T. Freeth et al., <em>Scientific Reports</em> 11, 5821 (2021).
